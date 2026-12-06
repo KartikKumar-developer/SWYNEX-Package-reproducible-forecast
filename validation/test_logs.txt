@@ -1,0 +1,6 @@
+=== SWYNEX Task 04: Reproducible Forecast Validation Suite ===
+
+[T01 - Normal input] PASS | 21 holdout rows forecast from saved config; MAE=3.878, RMSE=4.38
+[T02 - Missing or empty input] PASS | ValueError raised: Input dataset is empty (0 rows).
+[T03 - Constraint violation] PASS | ValueError raised: Constraint violation: 'units' contains negative values.
+[T04 - Deterministic rerun reproducibility] PASS | Rerun A & B identical SHA-256: predictions=56e010f6187d..., metrics=69b34e68c98a...

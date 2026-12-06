@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Load model_config.json and generate 21 holdout predictions with finite metrics,"21 holdout rows forecast from saved config; MAE=3.878, RMSE=4.38",PASS,outputs/forecast_predictions.csv & outputs/run_manifest.json
+T02,Missing or empty input,Raise ValueError for empty input without silent imputation,ValueError raised: Input dataset is empty (0 rows).,PASS,validation/test_logs.txt (synthetic empty CSV)
+T03,Constraint violation,Raise ValueError when units < 0,ValueError raised: Constraint violation: 'units' contains negative values.,PASS,validation/test_logs.txt (synthetic negative units CSV)
+T04,Deterministic rerun reproducibility,Two independent reruns from fixed config & input produce identical SHA-256 hashes,"Rerun A & B identical SHA-256: predictions=56e010f6187d..., metrics=69b34e68c98a...",PASS,validation/test_logs.txt & outputs/run_manifest.json

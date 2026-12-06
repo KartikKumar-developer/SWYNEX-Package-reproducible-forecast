@@ -1,0 +1,15 @@
+{
+  "model_name": "7-Day Moving Average",
+  "config_sha256": "f33a54b8a2b044f1a509aa716fa8df4153aee996c751dd9307cfb7335aca02a5",
+  "input_sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+  "predictions_sha256": "56e010f6187da2cb0a38d9e5ff6c9f345a546c14d9b512c6ff30a36635997d1a",
+  "metrics_sha256": "69b34e68c98adbea5a7e50e45820534aed3e06425a79541dde00e9da2d049110",
+  "holdout_rows": 21,
+  "metrics": {
+    "model": "7-Day Moving Average",
+    "holdout_rows": 21,
+    "MAE": 3.878,
+    "RMSE": 4.38,
+    "MAPE_%": 11.56
+  }
+}

@@ -1,0 +1,2 @@
+model,holdout_rows,MAE,RMSE,MAPE_%
+7-Day Moving Average,21,3.878,4.38,11.56

@@ -1,0 +1,21 @@
+{
+  "project": "Demand Forecasting (Simulated)",
+  "task": "Task 04 - Package Reproducible Forecast",
+  "model_name": "7-Day Moving Average",
+  "parameters": {
+    "ma_window": 7,
+    "min_periods": 1,
+    "holdout_days": 7,
+    "causal_shift": 1
+  },
+  "data": {
+    "input_path": "data/raw/practice-data.csv",
+    "required_columns": ["date", "sku", "units", "promotion"],
+    "sort_by": ["sku", "date"],
+    "synthetic_data": true
+  },
+  "reproducibility": {
+    "deterministic": true,
+    "random_seed": 42
+  }
+}
